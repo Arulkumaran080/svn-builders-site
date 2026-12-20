@@ -1,0 +1,15 @@
+node_modules
+dist
+*.local
+
+# Source material — not for a public repository
+*.pdf
+WhatsApp Image*.jpeg
+brand-preview.html
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
